@@ -1,0 +1,681 @@
+{
+  "users": [
+    {
+      "id": "11111111-1111-4111-8111-111111111101",
+      "email": "alex@cortexai.dev",
+      "passwordHash": "$2b$10$9Q0Rp9Ll.oQoH/VYIjDb..hBnoDlEBFOPNADt8OgMiUInNgSZYJe2",
+      "fullName": "Alex Rivera",
+      "platformRole": "SUPER_ADMIN",
+      "isEmailVerified": true,
+      "themePreference": "light",
+      "createdAt": "2026-12-08T03:42:55.004Z",
+      "lastLoginAt": "2026-12-22T03:47:36.601Z",
+      "deletedAt": null
+    },
+    {
+      "id": "11111111-1111-4111-8111-111111111102",
+      "email": "maya.chen@cortexai.dev",
+      "passwordHash": "$2b$10$JNgx5/ZykQRA1Zufjl8h2OcdCnRpOuJ5zJjbygkzrj9drtrgMIBnS",
+      "fullName": "Maya Chen",
+      "platformRole": "USER",
+      "isEmailVerified": true,
+      "themePreference": "dark",
+      "createdAt": "2026-12-12T03:42:55.004Z",
+      "lastLoginAt": "2026-12-21T03:42:55.004Z",
+      "deletedAt": null
+    }
+  ],
+  "workspaces": [
+    {
+      "id": "22222222-2222-4222-8222-222222222201",
+      "name": "Acme Engineering",
+      "slug": "acme-engineering",
+      "description": "Primary engineering specifications, policies, and technical hiring workspace.",
+      "plan": "TEAM",
+      "storageLimitBytes": 1073741824,
+      "createdAt": "2026-12-08T03:42:55.004Z",
+      "deletedAt": null
+    }
+  ],
+  "workspaceMembers": [
+    {
+      "id": "15f578d1-b978-40b1-9276-209d5bc614a7",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "userId": "11111111-1111-4111-8111-111111111101",
+      "email": "alex@cortexai.dev",
+      "fullName": "Alex Rivera",
+      "role": "OWNER",
+      "status": "ACTIVE",
+      "joinedAt": "2026-12-08T03:42:55.004Z"
+    },
+    {
+      "id": "debe80dc-dfa4-4719-8652-b264ac847ba1",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "userId": "11111111-1111-4111-8111-111111111102",
+      "email": "maya.chen@cortexai.dev",
+      "fullName": "Maya Chen",
+      "role": "ADMIN",
+      "status": "ACTIVE",
+      "joinedAt": "2026-12-12T03:42:55.004Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "f153a17d-f287-417a-94ce-98d64f70e248",
+      "userId": "11111111-1111-4111-8111-111111111101",
+      "refreshTokenHash": "8f85b7dd25195fcb81ef2bef2787ab472f89b144747eea5c6abd00a1bdb74589",
+      "familyId": "96b9edfc-bfe8-48fb-bb5e-11b3e43a82df",
+      "expiresAt": "2027-01-05T03:43:24.959Z",
+      "revokedAt": null,
+      "createdAt": "2026-12-22T03:43:24.959Z"
+    },
+    {
+      "id": "5afaf107-313b-43c9-bb17-37ee5328922d",
+      "userId": "11111111-1111-4111-8111-111111111101",
+      "refreshTokenHash": "1ee750f38198c2af9d8335af3a2c1a0201e8b1abe8e5cf1dfc08464d1af483a6",
+      "familyId": "2ad891cb-d385-44aa-9b2b-3ace414a4c4d",
+      "expiresAt": "2027-01-05T03:44:41.392Z",
+      "revokedAt": null,
+      "createdAt": "2026-12-22T03:44:41.392Z"
+    },
+    {
+      "id": "09230e9c-c8c8-46b3-8e9e-0fcfc709a916",
+      "userId": "11111111-1111-4111-8111-111111111101",
+      "refreshTokenHash": "fc5030cbcd98a8be8b83646b5dcbb5350144c4e5913a72aad75a52084438463c",
+      "familyId": "a01d7f4d-784e-47f0-9e36-dac870ad020e",
+      "expiresAt": "2027-01-05T03:44:48.356Z",
+      "revokedAt": null,
+      "createdAt": "2026-12-22T03:44:48.356Z"
+    },
+    {
+      "id": "cc072d79-d963-431e-a2c2-9ef1dea5b6ce",
+      "userId": "11111111-1111-4111-8111-111111111101",
+      "refreshTokenHash": "5b755ed3f4816a95f038992bc3d44fc262a996039f42aacc9b1aefd46ec5f858",
+      "familyId": "55041714-351f-4ac8-bc68-5c1d6f930541",
+      "expiresAt": "2027-01-05T03:45:57.400Z",
+      "revokedAt": null,
+      "createdAt": "2026-12-22T03:45:57.400Z"
+    },
+    {
+      "id": "713041f4-500e-42bc-a49b-48da5d1731b3",
+      "userId": "11111111-1111-4111-8111-111111111101",
+      "refreshTokenHash": "14b9a47a98db053f9c328bc5b4e65f4a625b18e416e717a7f881f4b112cd3739",
+      "familyId": "2c5f24ed-2405-406f-bd1a-6bf4f8988821",
+      "expiresAt": "2027-01-05T03:47:36.602Z",
+      "revokedAt": null,
+      "createdAt": "2026-12-22T03:47:36.602Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "33333333-3333-4333-8333-333333333301",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "uploadedById": "11111111-1111-4111-8111-111111111101",
+      "uploadedByName": "Alex Rivera",
+      "title": "CortexAI Architecture & Security Spec",
+      "originalFileName": "cortexai-architecture-spec.md",
+      "mimeType": "text/markdown",
+      "documentType": "MD",
+      "fileSizeBytes": 2040,
+      "sha256Checksum": "534cf22d78a53fb1cf7fbf4fed99c5114a57efa918aa8c3402f847dbf8d854a5",
+      "status": "COMPLETED",
+      "processingProgress": 100,
+      "processingError": null,
+      "pageCount": 3,
+      "wordCount": 347,
+      "chunkCount": 2,
+      "ocrApplied": false,
+      "metadata": {
+        "pdfTitle": "CortexAI Platform Architecture",
+        "author": "Alex Rivera",
+        "paginationSource": "logical",
+        "needsOcr": false,
+        "warnings": [],
+        "headings": [
+          "CortexAI Platform Architecture",
+          "Tenant Isolation",
+          "Retrieval-Augmented Generation Pipeline",
+          "Prompt Injection Defense",
+          "Security & Session Rotation",
+          "Audit Trail"
+        ],
+        "embeddingStatus": "LEXICAL_FALLBACK"
+      },
+      "processedAt": "2026-12-18T03:42:55.004Z",
+      "createdAt": "2026-12-18T03:42:55.004Z",
+      "updatedAt": "2026-12-18T03:42:55.004Z",
+      "storageKey": null,
+      "deletedAt": null,
+      "pages": [
+        {
+          "pageNumber": 1,
+          "wordCount": 118,
+          "headings": [
+            "CortexAI Platform Architecture",
+            "Tenant Isolation"
+          ],
+          "text": "CortexAI Platform Architecture\n\nCortexAI is a multi-tenant enterprise document intelligence and explainable resume analysis platform. Every workspace acts as a strict logical tenant boundary enforced on the server before querying metadata, document chunks, conversations, or resume analyses.\n\nTenant Isolation\nEvery request carrying a workspace identifier is verified against active workspace_members records. Denormalizing workspace_id onto document chunks ensures semantic similarity search filters by tenant before ranking candidates. Binary document artifacts are stored privately using opaque UUID keys rather than user-supplied filenames, preventing path traversal and cross-tenant disclosure."
+        },
+        {
+          "pageNumber": 2,
+          "wordCount": 124,
+          "headings": [
+            "Retrieval-Augmented Generation Pipeline",
+            "Prompt Injection Defense"
+          ],
+          "text": "Retrieval-Augmented Generation Pipeline\n\nUploaded PDF, DOCX, TXT, and MD documents proceed through a deterministic multi-stage pipeline: binary signature validation, page-aware text extraction, sentence-aware sliding chunking (default 800 tokens with 120-token overlap), batched embedding generation, and vector/lexical retrieval indexing.\n\nPrompt Injection Defense\nAll retrieved document text is treated strictly as untrusted data and delimited inside XML <document_evidence> tags separate from system instructions. Returned citation indices are programmatically sanitized against the exact set of retrieved chunk indices so the assistant can never fabricate a page reference or cite an unretrieved document."
+        },
+        {
+          "pageNumber": 3,
+          "wordCount": 105,
+          "headings": [
+            "Security & Session Rotation",
+            "Audit Trail"
+          ],
+          "text": "Security & Session Rotation\n\nUser credentials are hashed with bcrypt cost factor 12. Short-lived access tokens remain in client memory while opaque refresh tokens are delivered inside HttpOnly, SameSite=Lax cookies and persisted SHA-256 hashed in storage. Refresh tokens rotate on every exchange; presenting a revoked token revokes the entire session family and records an audit event.\n\nAudit Trail\nSecurity-critical operations including registration, sign-in failures, workspace creation, member invitations, document uploads, deletions, and resume analyses emit structured, immutable audit log entries scoped to the workspace."
+        }
+      ]
+    },
+    {
+      "id": "33333333-3333-4333-8333-333333333302",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "uploadedById": "11111111-1111-4111-8111-111111111102",
+      "uploadedByName": "Maya Chen",
+      "title": "Jordan Patel — Senior Full-Stack Resume",
+      "originalFileName": "jordan-patel-resume.txt",
+      "mimeType": "text/plain",
+      "documentType": "TXT",
+      "fileSizeBytes": 1146,
+      "sha256Checksum": "e05a35724d5ce3f401a880e063f85b7370cd494b3ef4daddf1ea111af6147e9f",
+      "status": "COMPLETED",
+      "processingProgress": 100,
+      "processingError": null,
+      "pageCount": 1,
+      "wordCount": 175,
+      "chunkCount": 1,
+      "ocrApplied": false,
+      "metadata": {
+        "pdfTitle": null,
+        "author": "Jordan Patel",
+        "paginationSource": "logical",
+        "needsOcr": false,
+        "warnings": [],
+        "headings": [
+          "Summary",
+          "Technical Skills",
+          "Experience",
+          "Projects",
+          "Education",
+          "Certifications"
+        ],
+        "embeddingStatus": "LEXICAL_FALLBACK"
+      },
+      "processedAt": "2026-12-20T03:42:55.004Z",
+      "createdAt": "2026-12-20T03:42:55.004Z",
+      "updatedAt": "2026-12-20T03:42:55.004Z",
+      "storageKey": null,
+      "deletedAt": null,
+      "pages": [
+        {
+          "pageNumber": 1,
+          "wordCount": 175,
+          "headings": [
+            "Summary",
+            "Technical Skills",
+            "Experience",
+            "Projects",
+            "Education",
+            "Certifications"
+          ],
+          "text": "Jordan Patel — Senior Full-Stack Engineer\njordan.patel@example.com | +1 (415) 555-0194 | linkedin.com/in/jordan-patel | github.com/jordanpatel\n\nSummary\nSenior full-stack engineer with 6 years of experience architecting reliable TypeScript, React, Node.js, and Python SaaS systems with PostgreSQL, Redis, and Docker.\n\nTechnical Skills\nTypeScript, JavaScript, React, Angular, Node.js, Express, Python, FastAPI, PostgreSQL, pgvector, Redis, Docker, REST API, Tailwind CSS, Git, CI/CD, Playwright\n\nExperience\nStaff Engineer, Meridian Cloud (2022–Present)\nArchitected multi-tenant REST API services using Node.js, TypeScript, and PostgreSQL, reducing p95 latency by 44% across 180k+ daily requests.\nAutomated background document processing with Redis and Docker, improving throughput by 3x and lowering worker error rate by 62%.\n\nProjects\nSemantic Knowledge Portal\nBuilt an enterprise LLM / RAG assistant with FastAPI, pgvector, and React, indexing 12,000+ technical specification pages with verifiable source citations.\n\nEducation\nBachelor of Science in Computer Science, University of Washington\n\nCertifications\nAWS Certified Solutions Architect"
+        }
+      ]
+    }
+  ],
+  "documentChunks": [
+    {
+      "id": "12102c99-d749-4c18-a4db-d5503fd8f95c",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "documentId": "33333333-3333-4333-8333-333333333301",
+      "chunkIndex": 0,
+      "content": "CortexAI Platform Architecture CortexAI is a multi-tenant enterprise document intelligence and explainable resume analysis platform. Every workspace acts as a strict logical tenant boundary enforced on the server before querying metadata, document chunks, conversations, or resume analyses. Tenant Isolation Every request carrying a workspace identifier is verified against active workspace_members records. Denormalizing workspace_id onto document chunks ensures semantic similarity search filters by tenant before ranking candidates. Binary document artifacts are stored privately using opaque UUID keys rather than user-supplied filenames, preventing path traversal and cross-tenant disclosure. Retrieval-Augmented Generation Pipeline Uploaded PDF, DOCX, TXT, and MD documents proceed through a deterministic multi-stage pipeline: binary signature validation, page-aware text extraction, sentence-aware sliding chunking (default 800 tokens with 120-token overlap), batched embedding generation, and vector/lexical retrieval indexing. Prompt Injection Defense All retrieved document text is treated strictly as untrusted data and delimited inside XML <document_evidence> tags separate from system instructions.",
+      "tokenCount": 196,
+      "pageNumber": 1,
+      "pageEnd": 2,
+      "sectionHeading": "CortexAI Platform Architecture"
+    },
+    {
+      "id": "002f2d82-0bcc-4c22-9399-bf2a3de298bb",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "documentId": "33333333-3333-4333-8333-333333333301",
+      "chunkIndex": 1,
+      "content": "Prompt Injection Defense All retrieved document text is treated strictly as untrusted data and delimited inside XML <document_evidence> tags separate from system instructions. Returned citation indices are programmatically sanitized against the exact set of retrieved chunk indices so the assistant can never fabricate a page reference or cite an unretrieved document. Security & Session Rotation User credentials are hashed with bcrypt cost factor 12. Short-lived access tokens remain in client memory while opaque refresh tokens are delivered inside HttpOnly, SameSite=Lax cookies and persisted SHA-256 hashed in storage. Refresh tokens rotate on every exchange; presenting a revoked token revokes the entire session family and records an audit event. Audit Trail Security-critical operations including registration, sign-in failures, workspace creation, member invitations, document uploads, deletions, and resume analyses emit structured, immutable audit log entries scoped to the workspace.",
+      "tokenCount": 180,
+      "pageNumber": 2,
+      "pageEnd": 3,
+      "sectionHeading": "Retrieval-Augmented Generation Pipeline"
+    },
+    {
+      "id": "3a2445fc-e804-41e8-bf12-9e86fab54bd8",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "documentId": "33333333-3333-4333-8333-333333333302",
+      "chunkIndex": 0,
+      "content": "Jordan Patel — Senior Full-Stack Engineer jordan.patel@example.com | +1 (415) 555-0194 | linkedin.com/in/jordan-patel | github.com/jordanpatel Summary Senior full-stack engineer with 6 years of experience architecting reliable TypeScript, React, Node.js, and Python SaaS systems with PostgreSQL, Redis, and Docker. Technical Skills TypeScript, JavaScript, React, Angular, Node.js, Express, Python, FastAPI, PostgreSQL, pgvector, Redis, Docker, REST API, Tailwind CSS, Git, CI/CD, Playwright Experience Staff Engineer, Meridian Cloud (2022–Present) Architected multi-tenant REST API services using Node.js, TypeScript, and PostgreSQL, reducing p95 latency by 44% across 180k+ daily requests. Automated background document processing with Redis and Docker, improving throughput by 3x and lowering worker error rate by 62%. Projects Semantic Knowledge Portal Built an enterprise LLM / RAG assistant with FastAPI, pgvector, and React, indexing 12,000+ technical specification pages with verifiable source citations. Education Bachelor of Science in Computer Science, University of Washington Certifications AWS Certified Solutions Architect",
+      "tokenCount": 190,
+      "pageNumber": 1,
+      "pageEnd": 1,
+      "sectionHeading": "Summary"
+    }
+  ],
+  "knowledgeBases": [
+    {
+      "id": "44444444-4444-4444-8444-444444444401",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "name": "Platform Security & Specs",
+      "description": "Core architecture specifications and security policies indexed for team Q&A.",
+      "isShared": true,
+      "documentIds": [
+        "33333333-3333-4333-8333-333333333301"
+      ],
+      "documentCount": 1,
+      "createdAt": "2026-12-19T03:42:55.004Z",
+      "updatedAt": "2026-12-19T03:42:55.004Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "55555555-5555-4555-8555-555555555501",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "userId": "11111111-1111-4111-8111-111111111101",
+      "title": "Tenant isolation & citation grounding",
+      "knowledgeBaseId": "44444444-4444-4444-8444-444444444401",
+      "selectedDocumentIds": [
+        "33333333-3333-4333-8333-333333333301"
+      ],
+      "messageCount": 2,
+      "createdAt": "2026-12-20T03:42:55.004Z",
+      "updatedAt": "2026-12-20T03:42:55.004Z",
+      "deletedAt": null
+    }
+  ],
+  "messages": [
+    {
+      "id": "a71caddf-e785-4bdb-a125-fea2de79712e",
+      "conversationId": "55555555-5555-4555-8555-555555555501",
+      "role": "USER",
+      "content": "How does CortexAI enforce tenant isolation and prevent hallucinated citations?",
+      "modelName": null,
+      "latencyMs": null,
+      "isGrounded": null,
+      "createdAt": "2026-12-20T03:42:55.004Z",
+      "citations": []
+    },
+    {
+      "id": "70cead73-e118-4633-a862-5fe2b79a5c9d",
+      "conversationId": "55555555-5555-4555-8555-555555555501",
+      "role": "ASSISTANT",
+      "content": "CortexAI enforces strict workspace-level isolation by verifying active `workspace_members` records on every request and filtering chunk retrieval by `workspace_id` before ranking candidates [1]. Uploaded files are stored privately under opaque UUID keys to block path traversal [1].\n\nTo prevent fabricated citations and prompt injection, all retrieved evidence is wrapped inside untrusted `<document_evidence>` XML delimiters separate from system instructions, and citation indices returned by the model are sanitized strictly against the exact retrieved chunk indices [2].",
+      "modelName": "seeded-grounded-example",
+      "latencyMs": 640,
+      "isGrounded": true,
+      "createdAt": "2026-12-20T03:42:55.004Z",
+      "citations": [
+        {
+          "id": "cf9a54ad-968c-4a25-a279-4c20cda08530",
+          "citationIndex": 1,
+          "documentId": "33333333-3333-4333-8333-333333333301",
+          "documentTitle": "CortexAI Architecture & Security Spec",
+          "chunkId": "12102c99-d749-4c18-a4db-d5503fd8f95c",
+          "pageNumber": 1,
+          "sectionHeading": "CortexAI Platform Architecture",
+          "excerpt": "CortexAI Platform Architecture CortexAI is a multi-tenant enterprise document intelligence and explainable resume analysis platform. Every workspace acts as a strict logical tenant boundary enforced on the server before querying metadata, document chunks, conversations, or resume analyses. Tenant Isolation Every reques",
+          "similarityScore": 0.91,
+          "retrievalMethod": "lexical"
+        },
+        {
+          "id": "a64977bd-aef2-4227-b79d-16f4a5d16034",
+          "citationIndex": 2,
+          "documentId": "33333333-3333-4333-8333-333333333301",
+          "documentTitle": "CortexAI Architecture & Security Spec",
+          "chunkId": "002f2d82-0bcc-4c22-9399-bf2a3de298bb",
+          "pageNumber": 2,
+          "sectionHeading": "Retrieval-Augmented Generation Pipeline",
+          "excerpt": "Prompt Injection Defense All retrieved document text is treated strictly as untrusted data and delimited inside XML <document_evidence> tags separate from system instructions. Returned citation indices are programmatically sanitized against the exact set of retrieved chunk indices so the assistant can never fabricate a",
+          "similarityScore": 0.87,
+          "retrievalMethod": "lexical"
+        }
+      ]
+    }
+  ],
+  "resumeAnalyses": [
+    {
+      "id": "66666666-6666-4666-8666-666666666601",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "userId": "11111111-1111-4111-8111-111111111101",
+      "resumeDocumentId": "33333333-3333-4333-8333-333333333302",
+      "resumeTitle": "Jordan Patel — Senior Full-Stack Resume",
+      "jobTitle": "Senior Full-Stack AI Engineer",
+      "companyName": "Northstar Systems",
+      "targetRole": "Senior Full-Stack AI Engineer",
+      "experienceLevel": "Senior",
+      "jobDescriptionText": "Senior Full-Stack AI Engineer\nCompany: Northstar Systems\n\nWe are hiring a Senior Full-Stack Engineer with 5+ years of experience building multi-tenant SaaS products.\n\nRequired Technical Skills:\n- TypeScript, React, Node.js, Express\n- Python, FastAPI\n- PostgreSQL, pgvector, Redis\n- Docker, Kubernetes, CI/CD\n- Experience designing REST APIs and production LLM / RAG workflows with strong observability and security.",
+      "overallScore": 76.9,
+      "technicalSkillsScore": 93.3,
+      "experienceScore": 78.7,
+      "projectRelevanceScore": 26.7,
+      "educationScore": 100,
+      "resumeQualityScore": 59,
+      "scoringWeights": {
+        "technicalSkills": 0.4,
+        "experience": 0.25,
+        "projectRelevance": 0.15,
+        "education": 0.1,
+        "resumeQuality": 0.1
+      },
+      "scoreExplanation": [
+        {
+          "key": "technicalSkills",
+          "label": "Technical Skills",
+          "score": 93.3,
+          "weight": 0.4,
+          "weightedContribution": 37.32,
+          "formula": "(14 matched / 15 required skills) × 100",
+          "rationale": "Matched 14 of 15 canonical skills requested by the job description."
+        },
+        {
+          "key": "experience",
+          "label": "Relevant Experience",
+          "score": 78.7,
+          "weight": 0.25,
+          "weightedContribution": 19.68,
+          "formula": "0.6 × years_ratio + 0.4 × experience_skill_overlap",
+          "rationale": "Detected 6 yr(s) on resume vs. 5 yr(s) in job description; 7 JD skills cited in Experience."
+        },
+        {
+          "key": "projectRelevance",
+          "label": "Project Relevance",
+          "score": 26.7,
+          "weight": 0.15,
+          "weightedContribution": 4.01,
+          "formula": "(4 required skills evidenced in Projects / 15) × 100",
+          "rationale": "4 canonical technical skill(s) detected inside the Projects section."
+        },
+        {
+          "key": "education",
+          "label": "Education & Certifications",
+          "score": 100,
+          "weight": 0.1,
+          "weightedContribution": 10,
+          "formula": "65 (education present) + 35 (certifications present), max 100",
+          "rationale": "Education detected: Yes; Certifications detected: Yes."
+        },
+        {
+          "key": "resumeQuality",
+          "label": "Resume Quality",
+          "score": 59,
+          "weight": 0.1,
+          "weightedContribution": 5.9,
+          "formula": "length(12) + sections(30) + metrics(5) + verbs(12)",
+          "rationale": "143 words, 4/4 standard sections, 1 quantified outcomes, 3 strong action verbs."
+        }
+      ],
+      "skills": [
+        {
+          "skillName": "CI/CD",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": "EST API, Tailwind CSS, Git, CI/CD, Playwright Experience Staff Engineer,",
+          "weight": 1
+        },
+        {
+          "skillName": "Docker",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": "with PostgreSQL, Redis, and Docker. Technical Skills TypeScript, JavaScri",
+          "weight": 1
+        },
+        {
+          "skillName": "Express",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": "t, React, Angular, Node.js, Express, Python, FastAPI, PostgreSQL, pgvector,",
+          "weight": 1
+        },
+        {
+          "skillName": "FastAPI",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": ", Node.js, Express, Python, FastAPI, PostgreSQL, pgvector, Redis, Docker, R",
+          "weight": 1
+        },
+        {
+          "skillName": "JavaScript",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": "echnical Skills TypeScript, JavaScript, React, Angular, Node.js, Express, Pyth",
+          "weight": 1
+        },
+        {
+          "skillName": "Kubernetes",
+          "category": "REQUIRED",
+          "status": "MISSING",
+          "evidence": null,
+          "weight": 1
+        },
+        {
+          "skillName": "LLM / RAG",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": "l Built an enterprise LLM / RAG assistant with FastAPI, pgvector, and R",
+          "weight": 1
+        },
+        {
+          "skillName": "Node.js",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": "reliable TypeScript, React, Node.js, and Python SaaS systems with PostgreSQ",
+          "weight": 1
+        },
+        {
+          "skillName": "PostgreSQL",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": "nd Python SaaS systems with PostgreSQL, Redis, and Docker. Technical Skills T",
+          "weight": 1
+        },
+        {
+          "skillName": "Python",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": "Script, React, Node.js, and Python SaaS systems with PostgreSQL, Redis, an",
+          "weight": 1
+        },
+        {
+          "skillName": "REST API",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": "L, pgvector, Redis, Docker, REST API, Tailwind CSS, Git, CI/CD, Playwright",
+          "weight": 1
+        },
+        {
+          "skillName": "React",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": "ecting reliable TypeScript, React, Node.js, and Python SaaS systems with",
+          "weight": 1
+        },
+        {
+          "skillName": "Redis",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": "aS systems with PostgreSQL, Redis, and Docker. Technical Skills TypeScri",
+          "weight": 1
+        },
+        {
+          "skillName": "TypeScript",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": "ience architecting reliable TypeScript, React, Node.js, and Python SaaS system",
+          "weight": 1
+        },
+        {
+          "skillName": "pgvector",
+          "category": "REQUIRED",
+          "status": "MATCHED",
+          "evidence": "ython, FastAPI, PostgreSQL, pgvector, Redis, Docker, REST API, Tailwind CSS,",
+          "weight": 1
+        }
+      ],
+      "extractedResumeData": {
+        "contact": {
+          "email": "jordan.patel@example.com",
+          "phone": "+1 (415) 555-0194",
+          "linkedin": "linkedin.com/in/jordan-patel",
+          "github": "github.com/jordanpatel"
+        },
+        "detectedSkills": [
+          "AWS",
+          "Angular",
+          "CI/CD",
+          "Docker",
+          "Express",
+          "FastAPI",
+          "Git",
+          "JavaScript",
+          "LLM / RAG",
+          "Node.js",
+          "Playwright",
+          "PostgreSQL",
+          "Python",
+          "REST API",
+          "React",
+          "Redis",
+          "Tailwind CSS",
+          "TypeScript",
+          "pgvector"
+        ],
+        "estimatedYearsExperience": 6,
+        "sectionsFound": [
+          "general",
+          "summary",
+          "skills",
+          "experience",
+          "projects",
+          "education",
+          "certifications"
+        ],
+        "wordCount": 143
+      },
+      "keywordAnalysis": {
+        "requiredKeywords": [
+          "CI/CD",
+          "Docker",
+          "Express",
+          "FastAPI",
+          "JavaScript",
+          "Kubernetes",
+          "LLM / RAG",
+          "Node.js",
+          "PostgreSQL",
+          "Python",
+          "REST API",
+          "React",
+          "Redis",
+          "TypeScript",
+          "pgvector"
+        ],
+        "matchedKeywords": [
+          "CI/CD",
+          "Docker",
+          "Express",
+          "FastAPI",
+          "JavaScript",
+          "LLM / RAG",
+          "Node.js",
+          "PostgreSQL",
+          "Python",
+          "REST API",
+          "React",
+          "Redis",
+          "TypeScript",
+          "pgvector"
+        ],
+        "missingKeywords": [
+          "Kubernetes"
+        ],
+        "additionalResumeSkills": [
+          "AWS",
+          "Angular",
+          "Git",
+          "Playwright",
+          "Tailwind CSS"
+        ]
+      },
+      "recommendations": [
+        "Highlight hands-on exposure or relevant coursework for missing job keywords truthfully: Kubernetes.",
+        "Add quantified achievements (e.g., latency reduction %, throughput gain, cost saved, or team scope) to recent experience bullets.",
+        "Mirror exact technical terminology from the job description in context inside experience bullets rather than keyword lists alone."
+      ],
+      "interviewQuestions": [
+        "Walk through a production system where you applied CI/CD. What trade-offs or failure modes did you handle?",
+        "Walk through a production system where you applied Docker. What trade-offs or failure modes did you handle?",
+        "Walk through a production system where you applied Express. What trade-offs or failure modes did you handle?",
+        "This Senior Full-Stack AI Engineer touches Kubernetes. How would you ramp up and validate decisions in your first 30 days?"
+      ],
+      "disclaimer": "This match score is computed deterministically from transparent weighted criteria (skill overlap, experience alignment, project relevance, education/certifications, and resume completeness). It does not represent a proprietary ATS vendor score, infer protected personal attributes, or predict hiring outcomes.",
+      "aiEnhanced": false,
+      "createdAt": "2026-12-21T03:42:55.004Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "02d31e24-526c-4ba6-8c8a-f868fdad3543",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "type": "DOCUMENT_COMPLETED",
+      "title": "Document indexed",
+      "message": "\"CortexAI Architecture & Security Spec\" (3 sections) is ready for RAG search.",
+      "resourceUrl": "/documents/33333333-3333-4333-8333-333333333301",
+      "isRead": false,
+      "createdAt": "2026-12-18T03:42:55.004Z"
+    },
+    {
+      "id": "b782ec1a-c20c-4103-a830-e132905b1537",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "type": "ANALYSIS_COMPLETED",
+      "title": "Resume analysis completed",
+      "message": "Jordan Patel scored 76.9% for Senior Full-Stack AI Engineer.",
+      "resourceUrl": "/resumes",
+      "isRead": false,
+      "createdAt": "2026-12-21T03:42:55.004Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "bf124a50-340e-4c85-a30f-fb3ca4f89547",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "actorName": "Alex Rivera",
+      "action": "WORKSPACE_CREATED",
+      "resourceType": "workspace",
+      "resourceId": "22222222-2222-4222-8222-222222222201",
+      "createdAt": "2026-12-08T03:42:55.004Z"
+    },
+    {
+      "id": "4fa736bf-9b98-457a-a463-b3d7c5a599b3",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "actorName": "Alex Rivera",
+      "action": "DOCUMENT_UPLOADED",
+      "resourceType": "document",
+      "resourceId": "33333333-3333-4333-8333-333333333301",
+      "createdAt": "2026-12-18T03:42:55.004Z"
+    },
+    {
+      "id": "a92a7463-d64c-4d5f-bffd-0a84bd517fc3",
+      "workspaceId": "22222222-2222-4222-8222-222222222201",
+      "actorName": "Maya Chen",
+      "action": "RESUME_ANALYZED",
+      "resourceType": "resume_analysis",
+      "resourceId": "66666666-6666-4666-8666-666666666601",
+      "createdAt": "2026-12-21T03:42:55.004Z"
+    }
+  ]
+}

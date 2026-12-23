@@ -1,0 +1,6 @@
+{
+  "name": "CortexAI",
+  "description": "Enterprise AI Document Intelligence (RAG) and Explainable Resume Analysis SaaS Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
